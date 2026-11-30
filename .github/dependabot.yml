@@ -22,6 +22,9 @@ updates:
     directory: "/scripts/build"
     schedule:
       interval: "weekly"
+    # The canonical builder requires the exact QUBOPreprocessing version used for its recorded provenance.
+    ignore:
+      - dependency-name: "QUBOPreprocessing"
     groups:
       build-julia-dependencies:
         patterns:
