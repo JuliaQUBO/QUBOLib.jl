@@ -2,6 +2,21 @@
 
 ## Unreleased
 
+## v0.2.10 - 2026-12-05
+
+- Rebuild and re-audit all 347 optional QOBLIB / ToQUBO Original QUBO archives
+  (`qoblib_toqubo`, `qoblib_toqubo_large`, and `qoblib_toqubo_domain_restricted`)
+  from the released `ToQUBO 0.9.0` (canonical reformulation metadata
+  `schema_version = 2`), `QUBOPreprocessing 0.2.2`, and
+  `PseudoBooleanOptimization 0.3.2` cohort on Julia `1.13.4` (`v0.2.10-data+13-qoblib-toqubo`).
+- All 347 Original binary QUBO polynomials remain bit-for-bit identical to
+  `v0.2.9-data+12-qoblib-toqubo`, with updated `ToQUBO 0.9.0` producer provenance
+  and schema-v2 reformulation-metadata checksums; all three partitions built,
+  packed, and passed independent extracted-archive audits without recovery.
+- Retain the canonical `v0.2.7-data+10` artifact (9,294 models) for fresh
+  default installations.
+  [Generated dataset DOI](https://doi.org/10.5281/zenodo.24867474)
+
 ## v0.2.9 - 2026-11-21
 
 - Import independently audited QOBLIB / ToQUBO Original QUBOs with exact

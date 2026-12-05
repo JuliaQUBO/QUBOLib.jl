@@ -1,6 +1,6 @@
 # Generated QOBLIB / ToQUBO collection
 
-QUBOLib 0.2.9 offers 347 audited saved Original QUBOs in three opt-in artifacts.
+QUBOLib 0.2.10 offers 347 audited saved Original QUBOs in three opt-in artifacts.
 You can load these binary objectives directly from their SQLite and HDF5 stores.
 Fresh default installations select the canonical `v0.2.7-data+10` artifact.
 
@@ -52,8 +52,8 @@ in the working copy. Loading a large model materializes its polynomial in memory
 Both hosts provide the same archives and release manifest. Each archive
 contains the upstream CC BY 4.0 data license and attribution, including
 attribution for individual models.
-[GitHub data release](https://github.com/JuliaQUBO/QUBOLib.jl/releases/tag/v0.2.9-data%2B12-qoblib-toqubo) ·
-[Zenodo dataset DOI](https://doi.org/10.5281/zenodo.24417375)
+[GitHub data release](https://github.com/JuliaQUBO/QUBOLib.jl/releases/tag/v0.2.10-data%2B13-qoblib-toqubo) ·
+[Zenodo dataset DOI](https://doi.org/10.5281/zenodo.24867474)
 
 ## Scientific and numeric scope
 
@@ -232,7 +232,7 @@ a separate trusted channel. The document contains:
   registered-package environment.
 - `packages` with exactly `ToQUBO`, `QUBOPreprocessing` and
   `PseudoBooleanOptimization`. Each object contains its exact `version`,
-  `commit` and `source_tree` (the report's `git_tree`). Use ToQUBO 0.8.2 and
+  `commit` and `source_tree` (the report's `git_tree`). Use ToQUBO 0.8.2 or 0.9.0 and
   QUBOPreprocessing 0.2.2.
 - `large_case_ids` with the independently reviewed large-model selection.
 
