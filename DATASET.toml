@@ -304,40 +304,40 @@ transformation_note = "QUBOLib imports 3,002 MQLib benchmark instances (88.4% of
 required_action = "Preserve the MQLib article and repository attribution, MIT copyright notice, and QUBOLib processing statement."
 
 [generated_release]
-tag = "v0.2.9-data+12-qoblib-toqubo"
-release_url = "https://github.com/JuliaQUBO/QUBOLib.jl/releases/tag/v0.2.9-data%2B12-qoblib-toqubo"
-zenodo_record_url = "https://zenodo.org/records/24417375"
-zenodo_version_doi = "10.5281/zenodo.24417375"
+tag = "v0.2.10-data+13-qoblib-toqubo"
+release_url = "https://github.com/JuliaQUBO/QUBOLib.jl/releases/tag/v0.2.10-data%2B13-qoblib-toqubo"
+zenodo_record_url = "https://zenodo.org/records/24867474"
+zenodo_version_doi = "10.5281/zenodo.24867474"
 zenodo_concept_doi = "10.5281/zenodo.24417374"
 manifest_asset = "QOBLIB-RELEASE-MANIFEST.json"
-manifest_github_url = "https://github.com/JuliaQUBO/QUBOLib.jl/releases/download/v0.2.9-data%2B12-qoblib-toqubo/QOBLIB-RELEASE-MANIFEST.json"
-manifest_zenodo_url = "https://zenodo.org/records/24417375/files/QOBLIB-RELEASE-MANIFEST.json"
-manifest_sha256 = "0b583868b5c495c6ce0649d9f6110e5ac5e4a40e56dabbb6f0853c58bcdb4725"
+manifest_github_url = "https://github.com/JuliaQUBO/QUBOLib.jl/releases/download/v0.2.10-data%2B13-qoblib-toqubo/QOBLIB-RELEASE-MANIFEST.json"
+manifest_zenodo_url = "https://zenodo.org/records/24867474/files/QOBLIB-RELEASE-MANIFEST.json"
+manifest_sha256 = "3321ee34b34792b95c374b8b1eb04d6c6f7bde10631a3426c0352765892969c0"
 data_license = "CC-BY-4.0"
 default_artifact_changed = false
 instances = 347
 integer_domain_instances = 325
 continuous_to_integer_instances = 22
-study_report_sha256 = "e67eb02a064057b8e95468f7609030534f6f4f3507d726786cab4977f862bd51"
+study_report_sha256 = "79fa690dc0fec41175766285192e23deef33e18c11681f4a142ba2e558056adc"
 source_plan_sha256 = "a8acdd4db972f27d3b48cccf0fa729c496e43bac3d39adceff218f4f5be54113"
-release_authority_sha256 = "c36b04621ffd0720e95c62d76544f0f0e55c7df11f6f03e1102c21766a05fb00"
+release_authority_sha256 = "e2c2edd6037bdf0c2d2a62a48d03ce533789a93c5947045c8cddef808c54c405"
 scope = "Audited saved Original binary objectives. Source feasibility and optimality remain unknown."
-public_mirrors_verified_at = "2026-11-21"
+public_mirrors_verified_at = "2026-12-05"
 
 [generated_release.builder]
-commit = "71dc9932e762ce606883914ef6c9619e61e31f9a"
+commit = "f238ed44054b3d8e71f6654fd10cbf862f101cd0"
 julia_version = "1.13.4"
 manifest_sha256 = "663ca0ad5d575bc264cdef3bd1e2a0196dc1e42516e5480b2bcaa181a1383811"
 project_sha256 = "76250ef0c55f7158b429b500a139d25bcf74bf65e3cf63549662e913aed69bad"
 repository = "https://github.com/JuliaQUBO/QUBOLib.jl"
-tree_sha1 = "f785e882df180e93d1ea720e14a60adf75901791"
+tree_sha1 = "c08821513a8f7fa4d8ee2796ad521f9776b603db"
 
 [generated_release.producer]
-auditor_sha256 = "699b744aa2f3c8204cc6c20d1c1fc268c0ca1c420e97f60dede429eedfdb8f58"
+auditor_sha256 = "bef6397e9b970d92a8943b11f5823080670d908e01a2e067b5077efa4c8020d5"
 julia_version = "1.13.4"
-manifest_sha256 = "a042e5f4d72f9aace7cd1e84a184e7b09d998a253a77697d4376616801f84ac1"
+manifest_sha256 = "43145c83a27630f486649d9eb21eead0f4f82be82efd6f9b3c0a1cb82d1a3c56"
 project_sha256 = "59b64cc0af0c18e3769039036e39d59dab7ebf3360cd23d1aaa7cb154a6c3df9"
-release_identity_sha256 = "296965c58888ca1c535719fce85da40b9a4ffbf7d44f98c2a388356e955c7baa"
+release_identity_sha256 = "e1bf2d38086da9a341d533df8a7f6ed42a514dc199e6c35f1a2e7974275031b9"
 
 [generated_release.producer.packages.PseudoBooleanOptimization]
 commit = "889172e5cf0c0eb6b5ef731c538d6a35e0ba8821"
@@ -350,9 +350,9 @@ source_tree = "c2b4b4dc8de60a96382dd7532ca2c10b73785cbd"
 version = "0.2.2"
 
 [generated_release.producer.packages.ToQUBO]
-commit = "86b4e4cc49a979e1658f512c481bb6d394aed365"
-source_tree = "e5e1b6bd168dd891a35fbbd188405c26a045afb0"
-version = "0.8.2"
+commit = "9914307bd03bfd040d2f6024ace0d4efcea9ba6a"
+source_tree = "47dfcb15eb74b7a091d9bf472dc9ce12579e0519"
+version = "0.9.0"
 
 [[generated_release.assets]]
 binding = "qoblib_toqubo"
@@ -361,14 +361,14 @@ asset_name = "qoblib_toqubo.tar.gz"
 variant = "integer-domain"
 size_class = "regular"
 instance_count = 305
-bytes = 259179941
-archive_sha256 = "2c4b06a71f420028f375ed9f86b1165caf93d3739111e9560b57c32bd0a3a119"
-git_tree_sha1 = "ebd23750edc7395871d7df967915a90b8a3ec586"
-import_manifest_sha256 = "b9455594b6f4461379712fc1d03971d292ee7f75c474212521f972df7b8ce910"
-public_provenance_sha256 = "26d461c92ceb7761f8c8ea19132cea502b4b20168d6ad36a65e4b21403ed33ba"
-independent_extract_sha256 = "c6ce08f9ac036287955f6da75093025db40bd753c50de767661cd9b8c708b0b0"
-github_url = "https://github.com/JuliaQUBO/QUBOLib.jl/releases/download/v0.2.9-data%2B12-qoblib-toqubo/qoblib_toqubo.tar.gz"
-zenodo_url = "https://zenodo.org/records/24417375/files/qoblib_toqubo.tar.gz"
+bytes = 259202930
+archive_sha256 = "081c8340df7c4b4db62f83188dfcd5982b1bc1b3ead22ae14be5956ff2b97b8f"
+git_tree_sha1 = "7db5f6d26d0e6990fa55a82dca224eec7892f3c6"
+import_manifest_sha256 = "142e8e0dc28e34cd77a6075a6d04aae20df4573e8d1d6e483d57ab73de1f5f9d"
+public_provenance_sha256 = "a0475ec6173002dcd4962fcc41ab1c62a5df2c1c647af42ff56d050295a3c0c1"
+independent_extract_sha256 = "a34b26065b5d11b1a8278b377a85139f8c8f647f7aea10a01cf363fae2083497"
+github_url = "https://github.com/JuliaQUBO/QUBOLib.jl/releases/download/v0.2.10-data%2B13-qoblib-toqubo/qoblib_toqubo.tar.gz"
+zenodo_url = "https://zenodo.org/records/24867474/files/qoblib_toqubo.tar.gz"
 
 [[generated_release.assets]]
 binding = "qoblib_toqubo_large"
@@ -377,14 +377,14 @@ asset_name = "qoblib_toqubo_large.tar.gz"
 variant = "integer-domain"
 size_class = "large"
 instance_count = 20
-bytes = 167422620
-archive_sha256 = "314c455cd5efc11dfccd877489bbe0c5bdaae028156680a00727c295e76d0f26"
-git_tree_sha1 = "ef799f89d9b59ceddf5785312262e6889e0916b2"
-import_manifest_sha256 = "03beb689f2c262a9d3acfa5d0baffa6a57ef757c4e1c89cf03f152185003991e"
-public_provenance_sha256 = "365c9ebaa6d9f7bcac9c97083c755e642513b79a34935b7cc88028fd794ed1b5"
-independent_extract_sha256 = "f934b44879f8a80d6732843882a876f3156345654883c4e31a978d515334b793"
-github_url = "https://github.com/JuliaQUBO/QUBOLib.jl/releases/download/v0.2.9-data%2B12-qoblib-toqubo/qoblib_toqubo_large.tar.gz"
-zenodo_url = "https://zenodo.org/records/24417375/files/qoblib_toqubo_large.tar.gz"
+bytes = 167417286
+archive_sha256 = "7662b52b5f5125dcacfc2b26cb17f68e197a31e8c0ad230ee3218cbc45a074b6"
+git_tree_sha1 = "917537aa941dd1590169bb952d134d8a8cdefed9"
+import_manifest_sha256 = "ab662474eb53de38b95f22f7c7026067b41b8a7f1753ba8ffeda3be53237674f"
+public_provenance_sha256 = "ef2d40c5d7496bb095010e2cbf4567c30fbfac15235c08135329b33dc8461234"
+independent_extract_sha256 = "edf79d32a7c43055f658e84d6a3b5c20dccf28daac85d6b21c153177603a264c"
+github_url = "https://github.com/JuliaQUBO/QUBOLib.jl/releases/download/v0.2.10-data%2B13-qoblib-toqubo/qoblib_toqubo_large.tar.gz"
+zenodo_url = "https://zenodo.org/records/24867474/files/qoblib_toqubo_large.tar.gz"
 
 [[generated_release.assets]]
 binding = "qoblib_toqubo_domain_restricted"
@@ -393,11 +393,11 @@ asset_name = "qoblib_toqubo_domain_restricted.tar.gz"
 variant = "continuous-to-integer"
 size_class = "regular"
 instance_count = 22
-bytes = 53510920
-archive_sha256 = "251afd251a972fbf7bc42dc408db0639c1684946730f8563c3340d215420c120"
-git_tree_sha1 = "4f2e722e85c84ce556e69448e142b7b4403855ca"
-import_manifest_sha256 = "69f3d05c97c9f53ee2f65d5d67bf51d17676ddad963869c13c9a53083f32893c"
-public_provenance_sha256 = "8147463977c8b5f71b22480f25dd151d9cbc6ad4f3806697b8627f857511a88c"
-independent_extract_sha256 = "79ac6670d12845c8a7aa90f68e0eb20cd01754112f95e6d1af5da522a1f0ffce"
-github_url = "https://github.com/JuliaQUBO/QUBOLib.jl/releases/download/v0.2.9-data%2B12-qoblib-toqubo/qoblib_toqubo_domain_restricted.tar.gz"
-zenodo_url = "https://zenodo.org/records/24417375/files/qoblib_toqubo_domain_restricted.tar.gz"
+bytes = 53529254
+archive_sha256 = "f536e41edcd7d666629ed4a83da46b4b115a58d3f3f72e116355195a4a464dd3"
+git_tree_sha1 = "a8b22207e79cbc68c1977b0596e76f3ebdf9ddaf"
+import_manifest_sha256 = "12b73b786c7f3f467b63ff4e1495d51f5cb91e547b2d32b05915516693c8869f"
+public_provenance_sha256 = "5fba7e563b7076ca2b8f6d564674e9b2f51418e70780bbdaf4126bb71cd1708c"
+independent_extract_sha256 = "0af90581e98b699233d69404546371e57bcd1225b7a3aef0c2b6fa95518d55d6"
+github_url = "https://github.com/JuliaQUBO/QUBOLib.jl/releases/download/v0.2.10-data%2B13-qoblib-toqubo/qoblib_toqubo_domain_restricted.tar.gz"
+zenodo_url = "https://zenodo.org/records/24867474/files/qoblib_toqubo_domain_restricted.tar.gz"

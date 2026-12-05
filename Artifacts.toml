@@ -7,37 +7,37 @@ lazy = true
     sha256 = "5b1e38ffb2616fc141fd988ed831edd6e219a5f1c2f62a9853d8ddee251e5032"
 
 [qoblib_toqubo]
-git-tree-sha1 = "ebd23750edc7395871d7df967915a90b8a3ec586"
+git-tree-sha1 = "7db5f6d26d0e6990fa55a82dca224eec7892f3c6"
 lazy = true
 
     [[qoblib_toqubo.download]]
-    url = "https://github.com/JuliaQUBO/QUBOLib.jl/releases/download/v0.2.9-data%2B12-qoblib-toqubo/qoblib_toqubo.tar.gz"
-    sha256 = "2c4b06a71f420028f375ed9f86b1165caf93d3739111e9560b57c32bd0a3a119"
+    url = "https://github.com/JuliaQUBO/QUBOLib.jl/releases/download/v0.2.10-data%2B13-qoblib-toqubo/qoblib_toqubo.tar.gz"
+    sha256 = "081c8340df7c4b4db62f83188dfcd5982b1bc1b3ead22ae14be5956ff2b97b8f"
 
     [[qoblib_toqubo.download]]
-    url = "https://zenodo.org/records/24417375/files/qoblib_toqubo.tar.gz"
-    sha256 = "2c4b06a71f420028f375ed9f86b1165caf93d3739111e9560b57c32bd0a3a119"
+    url = "https://zenodo.org/records/24867474/files/qoblib_toqubo.tar.gz"
+    sha256 = "081c8340df7c4b4db62f83188dfcd5982b1bc1b3ead22ae14be5956ff2b97b8f"
 
 [qoblib_toqubo_large]
-git-tree-sha1 = "ef799f89d9b59ceddf5785312262e6889e0916b2"
+git-tree-sha1 = "917537aa941dd1590169bb952d134d8a8cdefed9"
 lazy = true
 
     [[qoblib_toqubo_large.download]]
-    url = "https://github.com/JuliaQUBO/QUBOLib.jl/releases/download/v0.2.9-data%2B12-qoblib-toqubo/qoblib_toqubo_large.tar.gz"
-    sha256 = "314c455cd5efc11dfccd877489bbe0c5bdaae028156680a00727c295e76d0f26"
+    url = "https://github.com/JuliaQUBO/QUBOLib.jl/releases/download/v0.2.10-data%2B13-qoblib-toqubo/qoblib_toqubo_large.tar.gz"
+    sha256 = "7662b52b5f5125dcacfc2b26cb17f68e197a31e8c0ad230ee3218cbc45a074b6"
 
     [[qoblib_toqubo_large.download]]
-    url = "https://zenodo.org/records/24417375/files/qoblib_toqubo_large.tar.gz"
-    sha256 = "314c455cd5efc11dfccd877489bbe0c5bdaae028156680a00727c295e76d0f26"
+    url = "https://zenodo.org/records/24867474/files/qoblib_toqubo_large.tar.gz"
+    sha256 = "7662b52b5f5125dcacfc2b26cb17f68e197a31e8c0ad230ee3218cbc45a074b6"
 
 [qoblib_toqubo_domain_restricted]
-git-tree-sha1 = "4f2e722e85c84ce556e69448e142b7b4403855ca"
+git-tree-sha1 = "a8b22207e79cbc68c1977b0596e76f3ebdf9ddaf"
 lazy = true
 
     [[qoblib_toqubo_domain_restricted.download]]
-    url = "https://github.com/JuliaQUBO/QUBOLib.jl/releases/download/v0.2.9-data%2B12-qoblib-toqubo/qoblib_toqubo_domain_restricted.tar.gz"
-    sha256 = "251afd251a972fbf7bc42dc408db0639c1684946730f8563c3340d215420c120"
+    url = "https://github.com/JuliaQUBO/QUBOLib.jl/releases/download/v0.2.10-data%2B13-qoblib-toqubo/qoblib_toqubo_domain_restricted.tar.gz"
+    sha256 = "f536e41edcd7d666629ed4a83da46b4b115a58d3f3f72e116355195a4a464dd3"
 
     [[qoblib_toqubo_domain_restricted.download]]
-    url = "https://zenodo.org/records/24417375/files/qoblib_toqubo_domain_restricted.tar.gz"
-    sha256 = "251afd251a972fbf7bc42dc408db0639c1684946730f8563c3340d215420c120"
+    url = "https://zenodo.org/records/24867474/files/qoblib_toqubo_domain_restricted.tar.gz"
+    sha256 = "f536e41edcd7d666629ed4a83da46b4b115a58d3f3f72e116355195a4a464dd3"

@@ -11,8 +11,8 @@ authors:
 repository-code: "https://github.com/JuliaQUBO/QUBOLib.jl"
 url: "https://juliaqubo.github.io/QUBOLib.jl"
 license: MIT
-version: "0.2.9"
-date-released: 2026-11-21
+version: "0.2.10"
+date-released: 2026-12-05
 keywords:
   - "binary optimization"
   - "benchmark dataset"
@@ -31,15 +31,15 @@ references:
     version: "v0.2.7-data+10"
     year: 2026
   - type: data
-    title: "Audited QOBLIB Original QUBOs for QUBOLib v0.2.9"
+    title: "Audited QOBLIB Original QUBOs for QUBOLib v0.2.10"
     authors:
       - given-names: "Pedro"
         family-names: "Maciel Xavier"
       - given-names: "David E."
         family-names: "Bernal Neira"
-    url: "https://github.com/JuliaQUBO/QUBOLib.jl/releases/tag/v0.2.9-data%2B12-qoblib-toqubo"
-    doi: "10.5281/zenodo.24417375"
-    version: "v0.2.9-data+12-qoblib-toqubo"
+    url: "https://github.com/JuliaQUBO/QUBOLib.jl/releases/tag/v0.2.10-data%2B13-qoblib-toqubo"
+    doi: "10.5281/zenodo.24867474"
+    version: "v0.2.10-data+13-qoblib-toqubo"
     year: 2026
 preferred-citation:
   type: article
