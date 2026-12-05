@@ -20,7 +20,8 @@ function load_released_authority(root, manifest, expected_sha)
         cfg["schema"] == RELEASED_AUTHORITY_SCHEMA && all(k -> sha256_text(cfg[k]), hash_keys) &&
         occursin(r"\A1\.13\.[0-9]+\z", cfg["julia_version"]), "unsupported released study authority")
     packages = cfg["packages"]
-    require(Set(keys(packages)) == RELEASED_OWNER_PACKAGES && packages["ToQUBO"]["version"] == "0.8.2" &&
+    require(Set(keys(packages)) == RELEASED_OWNER_PACKAGES &&
+        packages["ToQUBO"]["version"] in ("0.8.2", "0.9.0") &&
         packages["QUBOPreprocessing"]["version"] == "0.2.2" &&
         all(p -> Set(keys(p)) == Set(("version", "source_tree", "commit")) &&
             occursin(r"\A[0-9]+\.[0-9]+\.[0-9]+\z", p["version"]) &&

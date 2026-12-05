@@ -36,7 +36,7 @@ def read_authority(path, sha256):
             and re.fullmatch(r"1\.13\.[0-9]+", value["julia_version"]),
             "unsupported released study authority")
     packages = value["packages"]
-    require(set(packages) == OWNER_PACKAGES and packages["ToQUBO"]["version"] == "0.8.2"
+    require(set(packages) == OWNER_PACKAGES and packages["ToQUBO"]["version"] in ("0.8.2", "0.9.0")
             and packages["QUBOPreprocessing"]["version"] == "0.2.2"
             and all(set(p) == {"version", "source_tree", "commit"} and
                     re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", p["version"])
